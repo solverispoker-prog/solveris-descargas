@@ -1,6 +1,6 @@
 # Solveris Poker · Descargas
 
-App de escritorio para Windows para estudiar tus torneos y spins de póker. **Versión beta 0.9.11.**
+App de escritorio para Windows para estudiar tus torneos y spins de póker. **Versión beta 0.9.12.**
 
 - **Es un programa privado.** No es software libre ni de código abierto: aquí solo está el instalador. Está prohibido copiarlo, publicarlo
   en otro sitio, modificarlo o repartirlo. [Licencia](LICENSE).
