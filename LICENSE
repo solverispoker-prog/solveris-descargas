@@ -19,6 +19,12 @@ Qué no puedes hacer sin permiso por escrito del titular
     copie o lo reconstruya.
   - Quitar o saltarse la comprobación del certificado o los avisos de derechos.
 
+Secreto y confidencialidad
+  Las tablas, las medidas, los ajustes y los métodos de cálculo del programa son secreto empresarial y confidenciales. Quien lo
+  usa se compromete a no extraerlos, no revelarlos y no utilizarlos para crear, entrenar o mejorar otro producto o servicio,
+  tampoco un modelo de inteligencia artificial. El compromiso sigue vigente aunque deje de usarlo, mientras la información siga
+  siendo secreta. El detalle, y lo que sí se puede hacer, está en el apartado 5 bis de los términos.
+
 El certificado es personal y se puede dar de baja si se incumple esta licencia. Las tablas y los cálculos llevan una marca ligada
 al certificado: si alguien los reparte, se sabe de cuál salieron.
 
@@ -40,5 +46,7 @@ Copyright (c) 2026 Solveris Poker. All rights reserved.
 This software is private and proprietary. It is NOT open source. No permission is granted to copy, publish, distribute, sell,
 sublicense, modify, decompile, reverse engineer (with or without AI tools), use to train AI models or create derivative works
 from it, in whole or in part, without the owner's prior written consent. It may only be used by the holder of a personal certificate issued by the owner. Its charts and
-calculation data carry a mark tied to that certificate. Provided "as is", without warranty
+calculation data carry a mark tied to that certificate. Its charts, measurements, settings and calculation methods are trade
+secrets and confidential: users agree not to extract them, disclose them or use them to create, train or improve any other product
+or service, including AI models. Provided "as is", without warranty
 of any kind, to the extent permitted by law.
