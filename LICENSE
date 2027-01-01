@@ -15,9 +15,12 @@ Qué no puedes hacer sin permiso por escrito del titular
   - Compartir tu certificado o usar el de otra persona.
   - Modificarlo o crear otros programas a partir de él o de sus tablas, rangos, textos e imágenes.
   - Descifrarlo, descompilarlo o hacer ingeniería inversa, salvo en lo que la ley permita sin que se pueda excluir.
+  - Usar el programa, su código, sus tablas o sus textos para entrenar modelos de inteligencia artificial, ni pedir a una que lo
+    copie o lo reconstruya.
   - Quitar o saltarse la comprobación del certificado o los avisos de derechos.
 
-El certificado es personal y se puede dar de baja si se incumple esta licencia.
+El certificado es personal y se puede dar de baja si se incumple esta licencia. Las tablas y los cálculos llevan una marca ligada
+al certificado: si alguien los reparte, se sabe de cuál salieron.
 
 El programa se entrega «tal cual», en versión beta y sin garantías, en la medida en que la ley lo permita. Es una herramienta
 de estudio: no garantiza ganancias ni es un consejo económico.
@@ -35,6 +38,7 @@ SOLVERIS POKER · PROPRIETARY LICENSE
 Copyright (c) 2026 Solveris Poker. All rights reserved.
 
 This software is private and proprietary. It is NOT open source. No permission is granted to copy, publish, distribute, sell,
-sublicense, modify, decompile or create derivative works from it, in whole or in part, without the owner's prior written
-consent. It may only be used by the holder of a personal certificate issued by the owner. Provided "as is", without warranty
+sublicense, modify, decompile, reverse engineer (with or without AI tools), use to train AI models or create derivative works
+from it, in whole or in part, without the owner's prior written consent. It may only be used by the holder of a personal certificate issued by the owner. Its charts and
+calculation data carry a mark tied to that certificate. Provided "as is", without warranty
 of any kind, to the extent permitted by law.
